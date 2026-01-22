@@ -39,3 +39,14 @@
 
 
 ### Parth
+
+## Jan 21
+
+### Kim
+1. I did:
+* Display all tickets that the current logged in Employee created
+* Employee can edit (cannot edit ticket status, that's for manager) & delete ticket 
+2. I will:
+* Integrate with the App Log in Auth
+* Retrieve current user id in order to create a ticket (request body required a createdById field)
+3. Blockers: N/A
