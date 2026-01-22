@@ -50,3 +50,9 @@
 * Integrate with the App Log in Auth
 * Retrieve current user id in order to create a ticket (request body required a createdById field)
 3. Blockers: N/A
+
+## Jan 22
+
+### Kim
+to do:
+fetch ticket tie to current user only
